@@ -16,4 +16,7 @@ preProcessData.py - This removes @terms, i.e. username info and http, urls from 
 
 LuceneIndex_MaritalDoc.java - Index the documents into lucene Index
 
+TermFreqs.java - gets the top terms from the entire indexed corpus, i.e. including all the positive, negative, train and test corpus.
+
+bunchcreator.py, Roc_ggplot_test.py are used for the sklearn package. to train the data and predict on the test data and plot the roc curve. 
 
